@@ -24,5 +24,16 @@ function nuevaPersona(){
     document.getElementById('idaltura').value="";
 }
 
+
 document.getElementById('btningresar').addEventListener('click', nuevaPersona);
+
+document.getElementById('btnmostrartodo').addEventListener('click' , ()=>{
+Personas.forEach(per => {
+    console.log(`nombre : ${per.nombre}, edad : ${per.edad}, altura: ${per.altura}`);
+    
+});
+
+
+})
+
 
